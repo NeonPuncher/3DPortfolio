@@ -56,7 +56,7 @@ import render_jack from "./Renders/Jack.gif";
 import render_xwing from "./Renders/XWing.gif";
 import render_abstract from "./Renders/AbstractShape.gif";
 import render_controller from "./Renders/Controller.gif";
-import render_gundam from "./Renders/gundam.gif";
+import render_gundam from "./Renders/Gundam.gif";
 
 export {
   logo,
