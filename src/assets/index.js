@@ -22,6 +22,7 @@ import threejs from "./tech/threejs.svg";
 
 import art from "./company/art.png";
 import drm from "./company/drm.png";
+import esc from "./company/2esc.png";
 import model from "./company/model.png";
 
 import rellain1 from "./Projects/rellain.png";
@@ -80,6 +81,7 @@ export {
   threejs,
   art,
   drm,
+  esc,
   model,
 
   rellain1,

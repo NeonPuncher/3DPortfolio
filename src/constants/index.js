@@ -15,6 +15,7 @@ import {
     max,
     git,
     drm,
+    esc,
     art,
     model,
     threejs,
@@ -145,6 +146,19 @@ import {
   ];
   
   const experiences = [
+    {
+      title: "Creative Content Designer",
+      company_name: "2 Escape",
+      icon: esc,
+      iconBg: "#0d1b2a",
+      date: "Oktober 2025 - Current",
+      points: [
+        "Designing and maintaining luxury branding for high-end clients",
+        "Creating creative formats for digital advertisement in Figma and Adobe package",
+        "Researching and designing intuitive UX and UI for landingpages for our clients",
+        "Conducting competitor analysis to improve and optimize marketing campaigns",
+      ],
+    },
     {
       title: "AR Developer",
       company_name: "Dutch Rose Media",
